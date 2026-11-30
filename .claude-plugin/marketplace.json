@@ -11,6 +11,15 @@
       "name": "kocsiscs-skills",
       "source": "./plugins/kocsiscs-skills",
       "description": "My own skills: bug hunting, bug fixing and the like."
+    },
+    {
+      "name": "mattpocock-skills",
+      "source": {
+        "source": "github",
+        "repo": "mattpocock/skills",
+        "sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+      },
+      "description": "Matt Pocock's engineering skills (MIT), pinned to a reviewed commit. Moving the pin is a pull request here."
     }
   ]
 }
