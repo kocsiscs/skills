@@ -12,3 +12,5 @@ A Claude Code plugin marketplace: the skills (and later other plugins) I use acr
 Skills are called with the plugin's name in front: `/kocsiscs-skills:<skill>`, `/mattpocock-skills:<skill>`.
 
 Matt's plugin does not follow his repo: it stays on the `sha` in `.claude-plugin/marketplace.json`. To take a newer version, read what changed (`https://github.com/mattpocock/skills/compare/<old>...<new>`), then move the `sha` in a pull request.
+
+Move it to a release (a `vX.Y.Z` tag, https://github.com/mattpocock/skills/tags). His `plugin.json` carries a `version`, and Claude Code updates a plugin only when that version changes: a pin moved to a later commit of the same version is not picked up by `claude plugin update` or auto-update, only by uninstalling and installing again.
