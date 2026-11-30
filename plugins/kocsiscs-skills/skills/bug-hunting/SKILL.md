@@ -1,6 +1,6 @@
 ---
 name: bug-hunting
-description: Hibavadászat egy kódbázison — egy időszak, feature, projekt vagy service átnézése párhuzamos review-körökkel, a találatok igazolása, ticket minden igazolt hibára, és egy riport. Használd, ha a felhasználó "hibavadászat", "bug hunt", "nézd át az elmúlt X commitot", "keress hibákat/egyértelmű hibákat", "mi romlott el mostanában" jellegű kérést ad. A javítások külön skillben vannak: `bug-fixing`.
+description: 'Hibavadászat egy kódbázison — egy időszak, feature, projekt vagy service átnézése párhuzamos review-körökkel, a találatok igazolása, ticket minden igazolt hibára, és egy riport. Használd, ha a felhasználó "hibavadászat", "bug hunt", "nézd át az elmúlt X commitot", "keress hibákat/egyértelmű hibákat", "mi romlott el mostanában" jellegű kérést ad. A javítások külön skillben vannak: `bug-fixing`.'
 ---
 
 # Hibavadászat
