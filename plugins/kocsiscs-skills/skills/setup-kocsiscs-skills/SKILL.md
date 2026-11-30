@@ -38,19 +38,35 @@ Olvasd be, ami megvan, ne feltételezz:
 
 ## 2. Amit találtál, és amit kérdezni kell
 
-Foglald össze röviden, mit találtál és mi hiányzik. Utána szakaszonként haladj, **egy szakasz, egy
-válasz**. Minden szakaszt a javasolt válasszal kezdj, hogy egy szóval el lehessen fogadni; ami a
-körülnézésből egyértelmű, azt ne kérdezd, csak mondd ki.
+**Kezdd azzal, mire jó az egész**, mert a felhasználó lehet, hogy nem emlékszik, mit indított el:
+két-három mondatban, hogy a `bug-hunting` és a `bug-fixing` bármely repón fut, és hogy most azt
+rögzítjük, ami csak erre a repóra igaz, a `docs/agents/` négy fájljába (a fenti táblázat), hogy a
+skilleknek ne kelljen minden futáskor kitalálniuk. Mondd meg, hány szakasz jön (A–D). Utána foglald
+össze röviden, mit találtál és mi hiányzik.
 
-- **A. Build és teszt** — a főág, a forrás- és tesztminták, a build- és tesztparancs (a leggyorsabb
-  forma, ami még elkapja a hibát), ismert, figyelmen kívül hagyható warningok, sorvégek.
-- **B. Munka-szokások** — commit subject és törzs, egy commit / ticket, PR kötelező-e, merge-mód,
-  review-visszajelzésre revert vagy force-push.
-- **C. A repó saját hibaosztályai** — ezt nem lehet a kódból kitalálni, ezt **kérdezd meg**: „Milyen
-  szabály megszegése hiba ebben a repóban, ami máshol nem lenne az?" Ajánlj jelölteket abból, amit
-  láttál (`.claude/rules/`, review-kommentek, visszatérő fix-commitok), de a felhasználó dönt.
-- **D. Ticket-szokások** — a cím nyelve és formája, assignee, a használt címkék, és a `gh`
-  kerülőutak, ha a körülnézésben valami elhasalt.
+Utána szakaszonként haladj, **egy szakasz, egy válasz**. **Minden szakasz elején mondd ki** egy-két
+mondatban: melyik fájlba kerül, melyik skill olvassa, és mi romlik el, ha rossz — a kérdés csak ezután
+jön. Utána a javaslat, hogy egy szóval el lehessen fogadni; ami a körülnézésből egyértelmű, azt ne
+kérdezd, csak mondd ki. Ha egy javaslat eltér a skillek alapértelmezésétől, mondd meg, mitől tér el.
+
+- **A. Build és teszt** → `build-and-test.md`. A `bug-hunting` ebből tudja, melyik ágról és mely
+  fájlokon vadásszon; a `bug-fixing` ezzel fordít és tesztel minden javítás után. Ha rossz, a vadászat
+  rossz fájllistán fut, vagy a javítás teszteletlenül megy PR-be. Kérdés: a főág, a forrás- és
+  tesztminták, a build- és tesztparancs (a leggyorsabb forma, ami még elkapja a hibát), ismert,
+  figyelmen kívül hagyható warningok, sorvégek.
+- **B. Munka-szokások** → `conventions.md`. A `bug-fixing` ebből tudja, hogyan commitoljon, hány
+  ticket mehet egy PR-be, és mit tegyen, ha a review változtatást kér. Ha rossz, a PR-ek nem a repó
+  szokása szerint néznek ki. (A skill alapértelmezése: ticketenként egy commit és egy PR, review-ra
+  revert commit.) Kérdés: commit subject és törzs, egy commit / ticket, PR kötelező-e, merge-mód,
+  review-visszajelzésre revert, új commit vagy force-push.
+- **C. A repó saját hibaosztályai** → `conventions.md`. A `bug-hunting` ezeket teszi a felderítő
+  agentek briefjébe, hogy célzottan keressék őket. Ezt nem lehet a kódból kitalálni, ezt **kérdezd
+  meg**: „Milyen szabály megszegése hiba ebben a repóban, ami máshol nem lenne az?" Ajánlj jelölteket
+  abból, amit láttál (`.claude/rules/`, review-kommentek, visszatérő fix-commitok), de a felhasználó dönt.
+- **D. Ticket-szokások** → az `issue-tracker.md` `## Ticket habits` szakasza. A `bug-hunting` ezek
+  szerint nyitja a ticketeket, a `bug-fixing` ezek szerint olvassa és kommenteli őket. Kérdés: a cím
+  nyelve és formája, assignee, a használt címkék, és a `gh` kerülőutak, ha a körülnézésben valami
+  elhasalt.
 
 Ha nincs `docs/agents/issue-tracker.md`, javasold, hogy előbb fusson Matt setupja
 (`/mattpocock-skills:setup-matt-pocock-skills`), mert az ő skilljei is abból dolgoznak; ha a
