@@ -20,7 +20,7 @@ olvasd be, ami megvan: `CLAUDE.md` / `AGENTS.md`, és a `docs/agents/` alól a `
 jelenti a „döntésre vár"-t). **Ahol ezek mást mondanak, mint a lenti alapértelmezés, azok nyernek.**
 
 Ha hiányoznak, nézd meg az utolsó néhány merge-elt PR-t és commitot, hogy a formát eltaláld, mondd
-meg a felhasználónak, mit feltételeztél, és ajánld fel a `setup-kocsiscs-skills` skillt.
+meg a felhasználónak, mit feltételeztél, és ajánld fel, hogy futtassa a `/kocsiscs-skills:setup-kocsiscs-skills` parancsot (magadtól nem indíthatod).
 
 ## 1. Mit javítasz — a hatókör kötelezően explicit
 

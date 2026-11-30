@@ -29,7 +29,7 @@ bármit futtatnál, olvasd be, ami megvan:
 Ha egyik sincs meg, ne állj meg: derítsd ki a repóból (főág:
 `git symbolic-ref --short refs/remotes/origin/HEAD`; nyelvek: `git ls-files | sed -n 's/.*\.//p' | sort | uniq -c | sort -rn | head`;
 szokások: az utolsó néhány merge-elt PR és commit), mondd meg a felhasználónak, mit feltételeztél, és
-ajánld fel a `setup-kocsiscs-skills` skillt, hogy legközelebb ne kelljen újra kitalálni.
+ajánld fel, hogy futtassa a `/kocsiscs-skills:setup-kocsiscs-skills` parancsot (magadtól nem indíthatod), hogy legközelebb ne kelljen újra kitalálni.
 
 A lenti parancsokban a főág `main`, a forrásminta `<forrásminták>` (pl. `'*.cs' '*.razor'` vagy
 `'*.ts' '*.tsx'`), a tesztmappák mintája `<tesztminta>` (pl. `'^test/'`): írd be a repó sajátját.
