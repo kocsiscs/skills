@@ -33,6 +33,9 @@ Olvasd be, ami megvan, ne feltételezz:
 - Sorvégek: `.gitattributes`, `git config core.autocrlf`, és hogy a fájlok vegyesen CRLF/LF-esek-e.
 - Szokások a történetből: `git log -30 --format='%an | %s'` (subject-minta, szerzők), és ha GitHub,
   `gh pr list --state merged -L 10 --json number,title,mergedAt` és `gh api repos/{owner}/{repo} -q '{squash: .allow_squash_merge, rebase: .allow_rebase_merge, merge: .allow_merge_commit}'`.
+- **Megy-e commit PR nélkül a főágra?** A főág utolsó ~30 commitjára nézd meg, melyik jött PR-ből:
+  `gh api repos/{owner}/{repo}/commits/<sha>/pulls -q '.[].number'` (üres = közvetlen push). Ha van
+  ilyen, a „minden PR-en megy" szabály hamis; kérdezd meg, ki és mikor commitol közvetlenül.
 - Ticket-szokások: `gh label list`, az utolsó néhány issue címe, assignee-je és szerkezete; és hogy
   működik-e `gh issue view <n> --comments` (ha a token scope-ja kevés, elhasal — ezt fel kell jegyezni).
 
@@ -90,7 +93,10 @@ sablonok `<…>` helyeit mind töltsd ki vagy töröld; ami a repóban már le v
 - **Melyik fájlt szerkeszted**: ha van `CLAUDE.md`, azt; különben ha van `AGENTS.md`, azt; ha egyik
   sincs, kérdezd meg, melyik legyen. Soha ne hozd létre a másikat, ha az egyik már megvan.
 - A `## Agent skills` szakaszt, ha már van (Matt setupja is ide ír), **helyben egészítsd ki**, ne
-  duplikáld. A két alpont:
+  duplikáld. **Új fejléc előtt nézd meg, van-e már hasonló nevű** (pl. `### Conventions and recipes`
+  vagy `### Build`): ha igen, a mutatót abba írd egy mondatként, ne tegyél mellé egy majdnem
+  ugyanolyan nevűt — két hasonló fejléc közül az agent bármelyiket olvashatja. A két alpont, ha
+  nincs ilyen:
 
   ```markdown
   ### Build and test
