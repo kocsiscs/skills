@@ -1,0 +1,16 @@
+{
+  "name": "kocsiscs",
+  "owner": {
+    "name": "Csaba Kocsis"
+  },
+  "metadata": {
+    "description": "The skills and plugins I use across my repos."
+  },
+  "plugins": [
+    {
+      "name": "kocsiscs-skills",
+      "source": "./plugins/kocsiscs-skills",
+      "description": "My own skills: bug hunting, bug fixing and the like."
+    }
+  ]
+}
